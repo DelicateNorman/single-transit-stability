@@ -1,0 +1,5 @@
+8 area 1.953125e-08 sampled peak 1.25793836e-12 scaled 1.25e-06 1.82168934e-09 disagreement 1.03e-11
+16 area 4.8828125e-09 sampled peak 8.62169348e-14 scaled 1.25e-06 1.41257826e-09 disagreement 3.73e-11
+32 area 1.22070312e-09 sampled peak 6.55984095e-15 scaled 1.25e-06 1.21595705e-09 disagreement 2.04e-10
+64 area 3.05175781e-10 sampled peak 5.20261316e-16 scaled 1.25e-06 1.09106706e-09 disagreement 1.16e-09
+128 area 7.62939453e-11 sampled peak 4.89351227e-17 scaled 1.25e-06 1.16106244e-09 disagreement 8.58e-09

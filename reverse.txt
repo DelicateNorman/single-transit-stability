@@ -1,0 +1,5 @@
+8 t 0.816666667 reverse -1.25793836268e-12 relative discrepancy 3.037e-11
+16 t 0.8175 reverse -8.6216934823e-14 relative discrepancy 2.59e-12
+32 t -0.8175 reverse 6.55984094871e-15 relative discrepancy 2.072e-10
+64 t 0.816666667 reverse -5.20261314966e-16 relative discrepancy 1.39e-09
+128 t -0.7825 reverse -4.89351224563e-17 relative discrepancy 4.201e-09
